@@ -1,355 +1,214 @@
-
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CV en ligne de Salma Jedlane, étudiante ingénieure en Génie Biomédical.">
-    <title>Salma Jedlane | CV en ligne</title>
+    <title>CV - JEDLANE Salma</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-    <header>
-        <nav class="navbar">
-            <a href="#accueil" class="logo">Salma Jedlane</a>
+    <div class="container">
 
-            <ul class="nav-links">
-                <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#apropos">À propos</a></li>
-                <li><a href="#competences">Compétences</a></li>
-                <li><a href="#parcours">Parcours</a></li>
-                <li><a href="#engagement">Engagement</a></li>
-                <li><a href="#projets">Projets</a></li>
-                <li><a href="#contact">Contact</a></li>
+        <header>
+            <h1>JEDLANE Salma</h1>
+            <h2>Étudiante en Génie Biomédical</h2>
+
+            <img src="images/photo.jpeg" alt="Photo de Salma Jedlane" class="photo">
+
+            <p class="intro">
+                Étudiante en deuxième année du cycle ingénieur en Génie Biomédical
+                à l'École Supérieure Mohammed VI d'Ingénierie en Sciences de la Santé
+                (ESM6ISS), motivée, sérieuse et passionnée par les technologies médicales.
+                À la recherche d'un stage technique afin de développer mes compétences
+                techniques, découvrir le milieu professionnel biomédical et contribuer
+                à des projets innovants au service de la santé.
+            </p>
+
+            <a href="documents/cv.pdf" target="_blank" class="cv-button">
+                Consulter mon CV PDF
+            </a>
+        </header>
+
+        <section>
+            <h3>Formation</h3>
+
+            <div class="item">
+                <p class="date">Septembre 2025 - Présent</p>
+                <h4>Cycle Ingénieur en Génie Biomédical (2ème année)</h4>
+                <p>École Supérieure Mohammed VI d'Ingénierie en Sciences de la Santé - Dakhla</p>
+            </div>
+
+            <div class="item">
+                <p class="date">30 Décembre 2025 - 2 Janvier 2026</p>
+                <h4>Participation à des conférences et ateliers</h4>
+                <p>Maintenance des équipements biomédicaux et instrumentation médicale.</p>
+                <p>École Supérieure Mohammed VI d'Ingénierie en Sciences de la Santé - Dakhla</p>
+            </div>
+
+            <div class="item">
+                <p class="date">Septembre 2023 - Juin 2025</p>
+                <h4>Diplôme Universitaire de Technologie, Génie Electrique</h4>
+                <p>École Supérieure de Technologie Dakhla</p>
+                <p>Mention Très Bien</p>
+            </div>
+
+            <div class="item">
+                <p class="date">Juin 2023</p>
+                <h4>Baccalauréat Science Physique - Français</h4>
+                <p>Lycée Abou Chouaib Doukkali - El Jadida</p>
+                <p>Mention Bien</p>
+            </div>
+
+            <div class="item">
+                <p class="date">Janvier 2022 - Janvier 2023</p>
+                <h4>Formation en entrepreneuriat – Compétition Injaz El Maghrib</h4>
+                <p>Lycée Abou Chouaib Doukkali - El Jadida</p>
+				<p><strong>Distinction :</strong> Prix Coup de Cœur</p>
+            </div>
+        </section>
+
+        <section>
+            <h3>Expériences professionnelles</h3>
+
+            <div class="item">
+                <p class="date">Juillet 2026</p>
+                <h4>Stage d'observation en Génie Biomédical</h4>
+                <p>Hôpital Privé Akdital – El Jadida</p>
+                <ul>
+                    <li>Découverte des différents services hospitaliers et de leurs équipements biomédicaux.</li>
+                    <li>Observation des opérations de maintenance préventive et corrective.</li>
+                    <li>Initiation au diagnostic et à la recherche de pannes des dispositifs médicaux.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <p class="date">Avril 2025 - Mai 2025</p>
+                <h4>Stage de fin d'étude</h4>
+                <p>OCP - Jorf Lasfar, BU JLN-SAP (Production acide sulfurique)</p>
+                <ul>
+                    <li>Étude d'un variateur MT ABB (10 000 V – 315 A), moteur WEG.</li>
+                    <li>Analyse AMDEC, maintenance préventive, gestion de pièces critiques.</li>
+                    <li>Observation de la salle BT/MT, GMAO et système SNCC.</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <p class="date">Juillet 2024</p>
+                <h4>Stage d'initiation</h4>
+                <p>OCP - Jorf Lasfar, Département de fusion de soufre</p>
+                <ul>
+                    <li>Visite de l'atelier électrique : MCC, Altivar 61, câblage tiroir.</li>
+                    <li>Observation du processus de fusion du soufre et des chaudières.</li>
+                    <li>Découverte du système de supervision automatisé.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h3>Projets réalisés</h3>
+
+            <div class="item">
+                <h4>Système automatisé de gestion d'un parking public</h4>
+                <p>
+                    Réalisation d'un système de parking automatisé à 6 places
+                    utilisant Arduino Mega, des capteurs infrarouges, un
+                    servomoteur et un écran LCD 20×4.
+                </p>
+                <p><strong>Technologies :</strong> Arduino Mega, capteurs IR, servomoteur, LCD.</p>
+            </div>
+
+            <div class="item">
+                <h4>Mini-projet : Exosquelette de rééducation du genou</h4>
+                <p>
+                    Étude de la commande de la position angulaire d'un servomoteur,
+                    avec modélisation du système et étude d'une régulation PID
+                    par la méthode de Ziegler-Nichols.
+                </p>
+                <p><strong>Notions :</strong> Modélisation, servomoteur, régulation PID.</p>
+            </div>
+
+            <div class="item">
+                <h4>Estimation de la fréquence respiratoire</h4>
+                <p>
+                    Travail réalisé sous MATLAB portant sur l'estimation de la
+                    fréquence respiratoire à partir de signaux physiologiques PPG/ECG.
+                </p>
+                <p><strong>Outil :</strong> MATLAB.</p>
+            </div>
+        </section>
+
+        <section>
+            <h3>Compétences</h3>
+            <ul>
+                <li>Microsoft Office (Word, Excel, PowerPoint)</li>
+                <li>MATLAB / Simulink</li>
+                <li>Tinkercad</li>
+                <li>Notions en électronique et instrumentation biomédicale</li>
+                <li>Lecture de schémas électriques</li>
             </ul>
-        </nav>
-    </header>
+        </section>
 
-    <main>
+        <section>
+            <h3>Qualités personnelles</h3>
+            <ul>
+                <li>Capacité d'adaptation</li>
+                <li>Sens de l'analyse</li>
+                <li>Travail en équipe</li>
+            </ul>
+        </section>
 
-        <!-- ACCUEIL -->
-        <section id="accueil" class="hero">
-            <div class="hero-content">
-                <p class="welcome">Bienvenue sur mon CV en ligne</p>
+        <section>
+            <h3>Langues</h3>
+            <ul>
+                <li>Arabe : Langue maternelle</li>
+                <li>Français : Courant</li>
+                <li>Anglais : Niveau intermédiaire</li>
+            </ul>
+        </section>
 
-                <h1>Salma Jedlane</h1>
+        <section>
+            <h3>Centres d'intérêt</h3>
+            <ul>
+                <li>Lecture</li>
+                <li>Technologies</li>
+            </ul>
+        </section>
 
-                <h2>Étudiante ingénieure en Génie Biomédical</h2>
+        <section id="contact" class="contact-section">
+            <h3>Contact</h3>
 
-                <p>
-                    Passionnée par les technologies médicales, l'électronique
-                    et l'innovation au service de la santé.
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn">Me contacter</a>
-                    <a href="documents/cv.pdf" class="btn btn-outline" download>
-                        Télécharger mon CV
-                    </a>
-                </div>
+            <div class="contact-item">
+                <strong>Email</strong>
+                <a href="mailto:jedlanesalma1@gmail.com">
+                    jedlanesalma1@gmail.com
+                </a>
             </div>
 
-            <div class="hero-image">
-                <img src="images/photo.jpeg" alt="Photo de Salma Jedlane">
+            <div class="contact-item">
+                <strong>LinkedIn</strong>
+                <a href="https://ma.linkedin.com/in/salma-jedlane-81ab76295"
+                   target="_blank">
+                    Mon profil LinkedIn
+                </a>
+            </div>
+
+            <div class="contact-item">
+                <strong>GitHub</strong>
+                <a href="https://github.com/jedlanesalma"
+                   target="_blank">
+                    Mon profil GitHub
+                </a>
             </div>
         </section>
 
-        <!-- A PROPOS -->
-        <section id="apropos" class="section">
-            <h2 class="section-title">À propos de moi</h2>
+        <footer>
+            <p>© 2026 - JEDLANE Salma</p>
+        </footer>
 
-            <div class="about-content">
-                <p>
-                    Étudiante en deuxième année du cycle ingénieur en Génie
-                    Biomédical à l'ESM6ISS – UM6SS Dakhla, je m'intéresse
-                    particulièrement aux technologies médicales et à la
-                    maintenance des équipements biomédicaux.
-                </p>
-
-                <p>
-                    Grâce à ma formation en génie électrique et à mes
-                    expériences en milieu industriel et hospitalier,
-                    je développe des compétences à l'intersection de
-                    l'électricité, de l'électronique et du domaine médical.
-                </p>
-
-                <p>
-                    Curieuse, organisée et motivée, je souhaite contribuer
-                    au développement de solutions technologiques au service
-                    de la santé.
-                </p>
-            </div>
-        </section>
-
-        <!-- COMPETENCES -->
-        <section id="competences" class="section section-light">
-            <h2 class="section-title">Mes compétences</h2>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <h3>Électricité et électronique</h3>
-                    <p>
-                        Lire et interpréter des schémas électriques,
-                        comprendre les systèmes électriques et électroniques.
-                    </p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Génie biomédical</h3>
-                    <p>
-                        Comprendre le fonctionnement des équipements
-                        biomédicaux et les principes de l'instrumentation médicale.
-                    </p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Logiciels et programmation</h3>
-                    <p>
-                        Utiliser MATLAB/Simulink, Tinkercad et les outils
-                        Microsoft Office : Word, Excel et PowerPoint.
-                    </p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Qualités personnelles</h3>
-                    <p>
-                        Faire preuve d'adaptabilité, d'esprit d'analyse,
-                        d'organisation et de travail en équipe.
-                    </p>
-                </div>
-
-            </div>
-
-            <div class="languages">
-                <h3>Langues</h3>
-                <p><strong>Arabe :</strong> langue maternelle</p>
-                <p><strong>Français :</strong> courant</p>
-                <p><strong>Anglais :</strong> intermédiaire</p>
-            </div>
-        </section>
-
-        <!-- PARCOURS -->
-        <section id="parcours" class="section">
-            <h2 class="section-title">Formation et expériences</h2>
-
-            <div class="timeline-grid">
-
-                <div class="timeline-card">
-                    <span class="date">Juillet 2026</span>
-                    <h3>Stage d'observation</h3>
-                    <h4>Hôpital Privé Akdital – El Jadida</h4>
-                    <ul>
-                        <li>Découverte des services hospitaliers et des équipements biomédicaux.</li>
-                        <li>Observation des opérations de maintenance préventive et corrective.</li>
-                        <li>Initiation au diagnostic et au dépannage des équipements.</li>
-                    </ul>
-                </div>
-
-                <div class="timeline-card">
-                    <span class="date">Avril – Mai 2025</span>
-                    <h3>Stage de fin d'études</h3>
-                    <h4>OCP Jorf Lasfar – BU JLN-SAP</h4>
-                    <ul>
-                        <li>Étude d'un variateur de vitesse moyenne tension ABB.</li>
-                        <li>Analyse AMDEC et étude de la maintenance préventive.</li>
-                        <li>Découverte de la GMAO et du système numérique de contrôle-commande.</li>
-                    </ul>
-                </div>
-
-                <div class="timeline-card">
-                    <span class="date">Juillet 2024</span>
-                    <h3>Stage d'initiation</h3>
-                    <h4>OCP Jorf Lasfar – Fusion de soufre</h4>
-                    <ul>
-                        <li>Découverte des installations électriques industrielles.</li>
-                        <li>Observation des armoires MCC et des variateurs Altivar 61.</li>
-                        <li>Découverte du processus de fusion du soufre et de sa supervision.</li>
-                    </ul>
-                </div>
-
-                <div class="timeline-card">
-                    <span class="date">Depuis septembre 2025</span>
-                    <h3>Cycle ingénieur en Génie Biomédical</h3>
-                    <h4>ESM6ISS – UM6SS, Dakhla</h4>
-                    <p>Formation en ingénierie biomédicale et technologies de la santé.</p>
-                </div>
-
-                <div class="timeline-card">
-                    <span class="date">Septembre 2023 – Juin 2025</span>
-                    <h3>Diplôme Universitaire de Technologie</h3>
-                    <h4>Génie Électrique – EST Dakhla</h4>
-                    <p>Mention Très Bien.</p>
-                </div>
-
-                <div class="timeline-card">
-                    <span class="date">Juin 2023</span>
-                    <h3>Baccalauréat Sciences Physiques</h3>
-                    <h4>Lycée Abou Chouaib Doukkali – El Jadida</h4>
-                    <p>Option français – Mention Bien.</p>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- FORMATION COMPLEMENTAIRE -->
-        <section class="section section-light">
-            <h2 class="section-title">Formations complémentaires</h2>
-
-            <div class="training-card">
-                <h3>Conférences et ateliers en génie biomédical</h3>
-                <p>ESM6ISS – Dakhla | 30 décembre 2025 – 2 janvier 2026</p>
-                <p>
-                    Participation à des conférences et ateliers portant sur
-                    la maintenance des équipements biomédicaux et
-                    l'instrumentation médicale.
-                </p>
-            </div>
-
-            <div class="training-card">
-                <h3>Formation en entrepreneuriat</h3>
-                <p>Injaz Al-Maghrib | 2022 – 2023</p>
-                <p>Participation à une formation et à un programme entrepreneurial.</p>
-            </div>
-        </section>
-
-        <!-- ENGAGEMENT ASSOCIATIF -->
-        <section id="engagement" class="section">
-            <h2 class="section-title">Engagement associatif et responsabilités</h2>
-
-            <div class="engagement-grid">
-
-                <div class="engagement-card">
-                    <span class="date">ESM6ISS – UM6SS, Dakhla</span>
-                    <h3>Présidente du club ROBODEV</h3>
-                    <p class="role">Robotics & Development Club</p>
-
-                    <ul>
-                        <li>Direction et coordination des activités du club.</li>
-                        <li>Organisation et supervision des projets et événements.</li>
-                        <li>Coordination des membres et encouragement du travail collaboratif.</li>
-                    </ul>
-                </div>
-
-                <div class="engagement-card">
-                    <span class="date">UM6SS – Dakhla</span>
-                    <h3>Secrétaire générale du BDS</h3>
-                    <p class="role">Bureau des Sports</p>
-
-                    <ul>
-                        <li>Organisation et suivi des réunions et activités.</li>
-                        <li>Gestion des documents et coordination administrative.</li>
-                        <li>Participation à l'organisation des événements sportifs.</li>
-                    </ul>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- PROJETS -->
-        <section id="projets" class="section section-light">
-            <h2 class="section-title">Mes projets</h2>
-
-            <div class="projects-grid">
-
-                <div class="project-card">
-                     <div class="project-content">
-                        <h3>Système de parking automatique</h3>
-                        <p>
-                            Conception d'un système de gestion automatique
-                            d'un parking à six places.
-                        </p>
-                        <p><strong>Outils :</strong> Arduino Mega, capteurs IR, LCD, servomoteur.</p>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-content">
-                        <h3>Exosquelette de rééducation du genou</h3>
-                        <p>
-                            Étude d'un système d'assistance à la rééducation
-                            du genou avec commande de position.
-                        </p>
-                        <p><strong>Outils :</strong> MATLAB, modèle du système, régulation PID.</p>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-content">
-                        <h3>Analyse de signaux biomédicaux</h3>
-                        <p>
-                            Estimation de la fréquence respiratoire à partir
-                            de signaux physiologiques.
-                        </p>
-                        <p><strong>Outils :</strong> MATLAB, PPG et ECG.</p>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section id="contact" class="section">
-            <h2 class="section-title">Contact</h2>
-
-            <div class="contact-container">
-
-                <div class="contact-info">
-                    <h3>Restons en contact</h3>
-
-                    <p>
-                        <strong>Email :</strong>
-                        <a href="mailto:jedlanesalma1@gmail.com">
-                            jedlanesalma1@gmail.com
-                        </a>
-                    </p>
-
-                    <p>
-                        <strong>LinkedIn :</strong>
-                        <a href="https://ma.linkedin.com/in/salma-jedlane-81ab76295" target="_blank"
-                           rel="noopener noreferrer">
-                            Mon profil LinkedIn
-                        </a>
-                    </p>
-
-                    <p>
-                        <strong>GitHub :</strong>
-                        <a href="https://github.com/" target="_blank"
-                           rel="noopener noreferrer">
-                            Mon profil GitHub
-                        </a>
-                    </p>
-                </div>
-
-                <form class="contact-form" action="#" method="post">
-                    <label for="nom">Nom complet</label>
-                    <input type="text" id="nom" name="nom"
-                           placeholder="Votre nom" required>
-
-                    <label for="email">Adresse email</label>
-                    <input type="email" id="email" name="email"
-                           placeholder="Votre email" required>
-
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message"
-                              rows="5" placeholder="Votre message..."
-                              required></textarea>
-
-                    <button type="submit" class="btn">Envoyer</button>
-                </form>
-
-            </div>
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>© 2026 Salma Jedlane – Tous droits réservés.</p>
-    </footer>
+    </div>
 
 </body>
 </html>
